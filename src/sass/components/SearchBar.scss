@@ -1,0 +1,84 @@
+@use "../_variables" as *;
+
+.searchbar-wrapper {
+  display: flex;
+  border: 1px solid;
+  width: 300px;
+  padding: 10px 12px;
+  position: relative;
+  box-sizing: border-box;
+  z-index: 6;
+  &.has-radius {
+    border-radius: 200px;
+  }
+  input {
+    border: none;
+    margin-left: 8px;
+    width: 100%;
+    &:focus-visible {
+      outline: none;
+    }
+  }
+  .dropdown {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    position: absolute;
+    top: 55px;
+    left: 0;
+    z-index: 6;
+    height: fit-content;
+    max-height: 200px;
+    overflow-y: auto;
+    border: 1px solid $grey-border;
+    border-radius: 10px;
+    .dropdown-item {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      background: $white;
+      border-bottom: 1px solid $grey-border;
+      border-top: 1px solid $grey-border;
+      justify-content: space-between;
+      &:hover {
+        background: $grey;
+      }
+      &:first-child {
+        border: none;
+        
+      }
+      &:last-child {
+        border: none;
+      }
+      .img-p {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        img {
+          width: 36px;
+          height: 36px;
+          border-radius: 50%;
+          object-fit: cover;
+          cursor: pointer;
+        }
+        p {
+          color: $military-green;
+          font-weight: 500;
+          font-size: 12px;
+          margin: 0;
+        }
+      }
+      .ls-padding {
+        padding: 8px 24px;
+      }
+    }
+  }
+}
+.team-backdrop {
+  width: 100vw;
+  height: 100vh;
+  z-index: 5;
+  position: fixed;
+  top: 0;
+  left: 0;
+}

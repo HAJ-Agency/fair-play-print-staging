@@ -1,0 +1,42 @@
+@use "../_variables" as *;
+
+.terms-page {
+   padding: 64px;
+   @media (max-width: 768px) {
+      padding: 20px;
+   }
+   .start-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      p {
+         max-width: 650px;
+      }
+   }
+   h1 {
+      color: $dark-green;
+   }
+   h4 {
+      color: $dark-green;
+   }
+   p {
+      color: $military-green;
+   }
+   a {
+      color: $dark-green;
+   }
+   .max-width-block {
+      flex-direction: column;
+   }
+   .terms-content-wrapper {
+      display: flex;
+      gap: 50px;
+      max-width: 1440px;
+      width: 100%;
+      flex-direction: column;
+      div {
+         width: 100%;
+      }
+   }
+}

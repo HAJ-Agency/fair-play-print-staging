@@ -1,0 +1,27 @@
+@use "../_variables" as *;
+
+.confirm-printess-product {
+    max-width: 600px;
+    width: 100%;
+    background: white;
+    padding: 20px;
+    border: 1px solid $dark-green;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    h3 {
+      color: $dark-green;
+      font-size: 14px;
+    }
+    p {
+      font-size: 12px;
+    }
+    .input-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      p {
+        color: $dark-green;
+        font-size: 14px;
+      }
+    }
+  }

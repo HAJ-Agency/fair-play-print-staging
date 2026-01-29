@@ -1,0 +1,64 @@
+@use "../_variables" as *;
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+.delivery-form {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 32px;
+  border: 1px solid $grey-border;
+  border-radius: 20px;
+  gap: 24px;
+  font-family: 'Roboto', sans-serif;
+  input {
+    padding: 12px;
+  }
+  label {
+    margin-bottom: 8px;
+    color: $dark-green;
+  }
+  .inputs-wrapper {
+    display: flex;
+    gap: 16px;
+    .simple-input {
+      display: flex;
+      flex-direction: column;
+      width: 50%;
+      &.long {
+        width: 100%;
+      }
+    }
+  }
+  .simple-input {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    img {
+      width: 20px;
+    }
+    &.long {
+      width: 100%;
+      .input-shell {
+        display: flex;
+        border: 1px solid rgb(118, 118, 118);
+        padding: 4px 16px;
+        .has-icon {
+          border: none;
+          width: 100%;
+          &:focus-visible {
+            outline: none;
+          }
+        }
+      }
+    }
+  }
+  .set-max-width {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    margin-top: 24px;
+  }
+}

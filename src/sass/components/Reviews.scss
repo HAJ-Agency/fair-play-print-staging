@@ -1,0 +1,32 @@
+@use "../_variables" as *;
+
+.reviews-wrapper {
+  display: flex;
+  padding: 64px;
+  gap: 64px;
+  @media (max-width: 1100px) {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .review {
+    .review-content {
+      color: $dark-green;
+      margin: 16px 0px 16px 0px;
+    }
+    p {
+      color: $dark-green;
+      font-size: 20px;
+      font-weight: 400;
+    }
+    .customer {
+      display: flex;
+      align-items: center;
+      img {
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+@use "../_variables" as *;
+
+.counter-wrapper {
+  display: flex;
+  align-items: center;
+  button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    p {
+      color: $dark-green;
+      font-size: 22px !important;
+      margin: 0;
+    }
+  }
+  div {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center;
+    border: 1px solid $dark-green;
+    width: 30px;
+    height: 30px;
+    p {
+      color: $dark-green;
+      font-size: 16px !important;
+      margin: 0;
+    }
+  }
+}

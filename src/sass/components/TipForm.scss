@@ -1,0 +1,72 @@
+@use "../_variables" as *;
+
+.tip-form-wrapper {
+  display: block;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease-in-out;
+  &.open {
+    max-height: 500px;
+    @media(max-width: 768px) {
+      max-height: 520px;
+    }
+  }
+  input {
+    padding: 12px;
+    border: 1px solid $dark-green;
+  }
+  h3 {
+    color: $military-green;
+    text-align: center;
+    font-weight: 500;
+    font-size: 13px;
+  }
+  label {
+    margin-bottom: 8px;
+    color: $dark-green;
+  }
+  .inputs-wrapper {
+    display: flex;
+    gap: 16px;
+    @media (max-width: 1100px) {
+      flex-direction: column;
+    }
+    .simple-input {
+      display: flex;
+      flex-direction: column;
+      width: 50%;
+      @media (max-width: 1100px) {
+        width: 100%;
+      }
+      &.long {
+        width: 100%;
+      }
+    }
+    &.bottom {
+      margin-top: 20px;
+    }
+  }
+  .simple-input {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    img {
+      width: 20px;
+    }
+    &.long {
+      width: 100%;
+    }
+  }
+  .submit-form-btn {
+    background: $light-green;
+    color: $white;
+    border-radius: 20px;
+    border: none;
+    padding: 14px 24px;
+    margin-top: 20px;
+    cursor: pointer;
+  }
+  .application-sent {
+    color: $dark-green;
+  }
+}

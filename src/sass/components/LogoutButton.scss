@@ -1,0 +1,18 @@
+@use "../_variables" as *;
+
+.logout-button-wrapper {
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  img {
+    width: 14px;
+    margin-left: 10px;
+  }
+  p {
+    color: $dark-green;
+    font-size: 11px;
+    margin-left: 3px;
+  }
+}

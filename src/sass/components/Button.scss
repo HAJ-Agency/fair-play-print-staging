@@ -1,0 +1,18 @@
+@use "../_variables" as *;
+
+.fairplay-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 14px 24px;
+  font-size: 13px;
+  border-radius: 200px;
+  font-weight: 500;
+  max-width: fit-content;
+  gap: 9px;
+  &.has-border {
+    border: 2px solid;
+  }
+}
+

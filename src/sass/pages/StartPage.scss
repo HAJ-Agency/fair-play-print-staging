@@ -1,0 +1,224 @@
+@use "../_variables" as *;
+
+.startpage {
+  .chooser-component-wrapper {
+    display: flex;
+    justify-content: end;
+    padding-bottom: 40px;
+    @media (max-width:1100px) {
+      padding-bottom: 0px;
+    }
+  }
+  .hero-block-wrapper {
+    padding: 0px 64px 30px 64px;
+    width: 1440px;
+    box-sizing: border-box;
+    @media (max-width: 1100px) {
+      padding: 20px;
+    }
+    .hero-block {
+      display: flex;
+      position: relative;
+      flex-direction: column;
+      justify-content: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      height: 70vh;
+      border-radius: 20px;
+      padding: 56px;
+      box-sizing: border-box;
+      @media (max-width: 1100px) {
+        background-position: 57% 100%;
+        padding: 20px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 50px;
+        font-weight: 500;
+        color: $white;
+        max-width: 50%;
+        line-height: 1;
+        z-index: 2;
+        @media (max-width: 1100px) {
+        font-size: 30px;
+        max-width: 60%;
+        }
+      }
+      p {
+        color: $yellow;
+        font-size: 20px;
+        font-weight: 500;
+        padding-bottom: 51px;
+        z-index: 2;
+        @media (max-width: 1100px) {
+          padding-bottom: 0;
+        }
+      }
+      .buttons-wrapper {
+        display: flex;
+        gap: 20px;
+        z-index: 2;
+        @media (max-width: 1100px) {
+          flex-direction: column;
+        }
+        .haj-ml-9 {
+          @media (max-width: 1100px) {
+            margin-left: 0;
+          }
+        }
+        .big-buttons {
+          text-transform: uppercase;
+          @media (min-width: 1100px) {
+            font-size: 20px;
+          }
+        }
+      }
+      .haj-ml-9 {
+        @media (max-width: 1100px) {
+          margin-left: 0;
+        }
+      }
+      .big-buttons {
+        margin-top: 10px;
+        z-index: 2;
+        @media (min-width: 1100px) {
+          font-size: 20px;
+        }
+      }
+      .overlay {
+        position: absolute;
+        background-color: rgba(0, 0, 0, .1);
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        @media (max-width:1100px) {
+          background-color: rgba(0, 0, 0, .3);
+        }
+      }
+    }
+  }
+  .card-block-wrapper {
+    display: flex;
+    padding: 0px 64px;
+    gap: 20px;
+    max-width: 1440px;
+    @media (max-width: 1100px) {
+      flex-direction: column;
+      align-items: center;
+      padding: 10px 40px;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: $grey-white;
+      padding: 24px 24px 34px 24px;
+      border-radius: 20px;
+      width: 50%;
+      @media (max-width: 1100px) {
+        width: 100%;
+      }
+      img {
+        width: 100%;
+      }
+      h3 {
+        color: $dark-green;
+        font-weight: 500;
+        font-size: 26px;
+        max-width: 528px;
+        text-align: center;
+        margin-bottom: 0;
+      }
+      p {
+        color: $military-green;
+        font-family: 400;
+        font-size: 15px;
+        padding-bottom: 28px;
+        text-align: center;
+        @media (max-width: 1100px) {
+          padding-bottom: 0;
+        }
+      }
+    }
+  }
+  .swiper-block-wrapper {
+    padding-top: 52px;
+    background-image: url('/src/img/curly-m.svg');
+    background-repeat: no-repeat;
+    background-position: 50% 45%;
+    .info-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      @media (max-width: 1100px) {
+        padding: 20px;
+      }
+      h3 {
+        color: $dark-green;
+        font-size: 26px;
+        font-weight: 500;
+        max-width: 632px;
+        text-align: center;
+        margin-top: 10px;
+        line-height: 1.5;
+      }
+      a {
+        display: flex;
+        text-decoration: none;
+        p {
+          font-size: 12px;
+          color: $military-green;
+          margin: 0;
+        }
+      }
+      h2 {
+        font-size: 36px;
+        font-weight: 500;
+        color: $dark-green;
+      }
+    }
+  }
+  .products-button {
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .max-width-block {
+    @media (min-width: 1440px) {
+      &.has-background {
+        background-image: url('/src/img/red-hills.svg');
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+    }
+  }
+  .reviews-component-wrapper {
+    background-image: url('/src/img/red-hills.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 1440px;
+    @media (min-width: 1440px) {
+      background-image: none;
+    }
+    .reviews-quote {
+      padding: 0px 64px;
+      @media (max-width: 1100px) {
+        padding: 20px;
+      }
+      h1 {
+        color: $dark-green;
+        font-weight: 500;
+        font-size: 36px;
+      }
+      p {
+        color: $military-green;
+        font-size: 16px;
+        font-weight: 400;
+      }
+    }
+   }
+}

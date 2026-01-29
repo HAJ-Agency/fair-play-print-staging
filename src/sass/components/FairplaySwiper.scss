@@ -1,0 +1,115 @@
+@use "../_variables" as *;
+
+.fairplay-swiper {
+  padding: 64px;
+  @media (max-width: 1100px) {
+    padding: 20px;
+  }
+.swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+  .product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: $grey;
+    padding: 30px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: $dark-green;
+    max-width: 405px;
+    height: fit-content;
+    width: 100%;
+    text-align: left;
+    @media (max-width: 700px) {
+      max-width: none;
+    }
+    .image-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 350px;
+    }
+    img {
+      width: 250px;
+      max-height: 350px;
+    }
+    .name-price {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      padding-top: 14px;
+      p {
+        margin: 0;
+        font-size: 18px;
+        max-width: 260px;
+        margin-bottom: 10px
+      }
+      .price {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        .small-text {
+          font-size: 8px;
+        }
+        p {
+          margin: 0;
+        }
+      }
+    }
+    .card-info-wrapper {
+      display: flex;
+      width: 100%;
+      .card-info {
+        color: $military-green;
+        font-size: 15px;
+        font-weight: 400;
+        margin-top: 0;
+      }
+      button {
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        p {
+          margin-top: 0;
+          color: $dark-green;
+          font-size: 15px;
+          font-weight: 400;
+          text-decoration: underline;
+        }
+      }
+    }
+    .max-width {
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+    }
+  }
+  .nav-buttons {
+    display: flex;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    button {
+      display: flex;
+      align-items: center;
+      background: transparent;
+      border: 2px solid $dark-green;
+      padding: 10px;
+      border-radius: 50%;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+  }
+  .swiper-scrollbar-horizontal {
+    display: flex;
+    align-items: center;
+    height: 2px !important;
+    .swiper-scrollbar-drag {
+      background-color: $dark-green;
+      height: 5px !important;
+    }
+  }
+}

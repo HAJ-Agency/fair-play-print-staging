@@ -1,0 +1,230 @@
+@use "../_variables" as *;
+
+.basket-wrapper {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  z-index: 7;
+  position: fixed;
+  top: 0;
+  left: 0;
+  .backdrop {
+    display: flex;
+    background: rgba(0, 0, 0, .3);
+    width: 80%;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    .modal-for-frame-picker {
+      background: $white;
+      padding: 20px;
+      border-radius: 20px;
+      h3 {
+        color: $dark-green;
+      }
+      p {
+        color: $military-green;
+        strong {
+          color: red;
+        }
+        a {
+          color: $dark-green;
+        }
+      }
+      .close {
+        text-decoration: underline;
+      }
+    }
+    @media (max-width: 1300px) {
+      width: 70%;
+    }
+    @media (max-width: 900px) {
+      width: 0%;
+    }
+  }
+  .basket {
+    width: 30%;
+    padding: 64px 54px;
+    background: $white;
+    overflow-x: auto;
+    @media (max-width: 1300px) {
+      width: 30%;
+    }
+    @media (max-width: 900px) {
+      width: 100%;
+      padding: 40px;
+    }
+    .modal-for-frame-picker-mobile {
+      background: $white;
+      padding: 20px 10px;
+      border: 1px solid $orange;
+      margin-bottom: 20px;
+      @media (min-width: 900px) {
+        display: none;
+      }
+      h3 {
+        color: $dark-green;
+      }
+      p {
+        color: $military-green;
+        strong {
+          color: red;
+        }
+        a {
+          color: $dark-green;
+        }
+      }
+      .close {
+        text-decoration: underline;
+      }
+    }
+    .top-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      h3 {
+        color: $dark-green;
+        font-size: 24px;
+        font-weight: 500;
+        margin-top: 0;
+        line-height: 1;
+      }
+      button {
+        background: transparent;
+        border: none;
+        cursor: pointer;
+      }
+    }
+    .empty {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      p {
+        color: $dark-green;
+      }
+    }
+    .total-wrapper {
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid $dark-green;
+      margin-top: 72px;
+      p {
+        color: $dark-green;
+        font-size: 16px;
+        font-weight: 500;
+      }
+    }
+    .keep-shopping-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .support-team-wrapper-basket {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-bottom: 20px;
+      p {
+        color: $dark-green;
+        strong {
+          color: $orange;
+        }
+      }
+      .thin {
+        padding: 10px 24px;
+        width: 100%;
+        max-width: 170px !important;
+      }
+      h3 {
+        color: $dark-green;
+
+        strong {
+          color: $orange;
+        }
+      }
+      h4 {
+        color: $dark-green;
+        margin-top: 0;
+        strong {
+          color: $light-green;
+          margin-left: 5px;
+        }
+      }
+      .buttons-wrapper {
+        display: flex;
+        .change-team {
+          text-decoration: underline !important;
+          font-size: 16px;
+        }
+      }
+    }
+    .pick-team-modal-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100vw;
+      height: 100vh;
+      z-index: 7;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: rgba(255,255,255, 0.6);
+      .pick-team-modal {
+        display: flex;
+        flex-direction: column;
+        max-width: 678px;
+        width: 100%;
+        background: $white;
+        padding: 50px;
+        border-radius: 20px;
+        box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.25);
+        box-sizing: border-box;
+        gap: 40px;
+        @media (max-width: 1100px) {
+          padding: 20px;
+        }
+        .heading-close {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          h3 {
+            color: $dark-green;
+            font-weight: 500;
+            font-size: 21px;
+            margin: 0;
+          }
+          button {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+          }
+        }
+      }
+    }
+    .no-team-support {
+      text-align: center;
+      color: red;
+    }
+    .max-width {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+    }
+    .seller-support {
+      p {
+        text-align: center;
+        color: $dark-green;
+        strong {
+          color: $dark-green;
+        }
+      }
+    }
+  }
+}

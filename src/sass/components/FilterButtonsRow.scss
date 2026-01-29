@@ -1,0 +1,27 @@
+@use "../_variables" as *;
+
+.filter-buttons-row-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 22px;
+  max-width: 1440px;
+  width: 100%; 
+  padding: 0px 44px 44px 44px;
+  @media (max-width: 768px) {
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  h3 {
+    color: $dark-green;
+  }
+  .sorting-btn {
+    border: 2px solid $grey-border !important;
+    border-radius: 12px;
+    &:hover {
+      background: rgba(0, 100, 0, .1)
+    }
+  }
+}

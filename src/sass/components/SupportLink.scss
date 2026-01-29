@@ -1,0 +1,23 @@
+@use "../_variables" as *;
+
+.supportlink-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  max-width: 1440px;
+  padding: 0px 40px;
+  width: 100%;
+  box-sizing: border-box;
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  }
+}

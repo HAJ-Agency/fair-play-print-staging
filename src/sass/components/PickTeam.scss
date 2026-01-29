@@ -1,0 +1,45 @@
+@use "../_variables" as *;
+
+.pickteam-wrapper {
+  display: flex;
+  align-items: center;
+  // padding-bottom: 30px;
+  position: relative;
+  .pickteam {
+    display: flex;
+    gap: 16px;
+    @media (max-width: 1100px) {
+      flex-direction: column;
+    }
+    .is-wider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 120px;
+      max-width: none;
+      box-sizing: border-box;
+    }
+    .has-deco {
+      text-decoration: underline;
+      padding-right: 0;
+      padding-left: 0;
+    }
+    
+  }
+}
+.tip-us-btn {
+  display: flex;
+  background: transparent;
+  border-bottom: $light-grey 1px solid;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  align-items: flex-start;
+  cursor: pointer;
+  p {
+    color: $military-green;
+    strong {
+      text-decoration: underline;
+    }
+  }
+}

@@ -1,0 +1,254 @@
+@use "../_variables" as *;
+
+.public-team-page-wrapper {
+  .chooser-component-wrapper {
+    display: flex;
+    justify-content: end;
+  }
+  .profile-block-wrapper {
+    padding: 64px;
+    max-width: 1440px;
+    width: 100%;
+    @media (max-width: 1100px) {
+      padding: 0px;
+    }
+    .green-block {
+      height: 240px;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-color: $dark-green;
+      border-radius: 20px 20px 0px 0px;
+      @media (max-width: 1100px) {
+        border-radius: 0px;
+      }
+    }
+    .profile-block {
+      display: flex;
+      justify-content: space-between;
+      padding: 0px 32px;
+      @media (max-width: 1100px) {
+        flex-direction: column;
+        padding: 20px;
+      }
+      .info-and-img {
+        display: flex;
+        align-items: center;
+        position: relative;
+        .profile-pic {
+          width: 158px;
+          height: 158px;
+          border-radius: 50%;
+          position: absolute;
+          object-fit: cover;
+          top: -47px;
+          border: 3px solid $white;
+          background: rgba(0, 0, 0, .4);
+          @media (max-width: 1100px) {
+            top: -70px;
+          }
+        }
+        .profile-info {
+          margin-left: 200px;
+          @media (max-width: 1100px) {
+            margin-left: 167px;
+          }
+          h3 {
+            font-size: 28px;
+            font-weight: 500;
+            color: $dark-green;
+            margin: 0;
+            @media (max-width: 1100px) {
+              font-size: 18px;
+            }
+          }
+          .admin {
+            font-size: 12px;
+            font-weight: 500;
+            color: $military-green;
+            margin: 5px 0px;
+          }
+          p {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 400;
+            color: $dark-green;
+            @media (max-width: 1100px) {
+              font-size: 12px;
+            }
+          }
+        }
+      }
+      .copy-and-email {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        @media (max-width: 1100px) {
+          margin-top: 64px;
+        }
+        p {
+          font-size: 14px;
+          font-weight: 500;
+          color: $dark-green;
+        }
+        .button-wrapper {
+          display: flex;
+          gap: 10px;
+          .mail-link-button {
+              display: flex;
+              color: $dark-green;
+              border-color: $dark-green;
+              align-items: center;
+              justify-content: center;
+              text-decoration: none;
+              padding: 14px 24px;
+              font-size: 13px;
+              border-radius: 200px;
+              font-weight: 500;
+              max-width: fit-content;
+              gap: 9px;
+              &.has-border {
+                border: 2px solid;
+              }
+          }
+        }
+      }
+    }
+  }
+  .qr-description-block {
+    display: flex;
+    padding-bottom: 64px;
+    max-width: 1440px;
+    width: 100%;
+    box-sizing: border-box;
+    flex-direction: column;
+    gap: 50px;
+    @media (max-width: 1440px) {
+      padding: 64px;
+    }
+    @media (max-width: 1100px) {
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+    .information-block {
+      max-width: 1440px;
+      width: 50%;
+      @media (max-width: 1100px) {
+        padding: 20px;
+        width: 100%;
+      }
+      h3 {
+        font-size: 24px;
+        font-weight: 500;
+        color: $dark-green;
+        @media (max-width: 1100px) {
+          text-align: left;
+        }
+      }
+      .description {
+        font-size: 16px;
+        font-weight: 400;
+        color: $military-green;
+        white-space: pre-line;
+      }
+    }
+    .divider {
+      background: $grey-border;
+      width: 100%;
+      height: 1px;
+    }
+    .holiday-ad {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 50%;
+      padding: 30px;
+      border: 1px solid $orange;
+      border-radius: 20px;
+      @media (max-width: 1100px) {
+        padding: 20px;
+        width: 100%;
+        flex-direction: column-reverse;
+        border: none;
+        margin-bottom: 64px;
+      }
+      .info {
+        width: 50%;
+        @media (max-width: 1100px) {
+          width: 100%;
+        }
+        h3 {
+          font-size: 24px;
+          font-weight: 500;
+          color: $dark-green;
+          margin-top: 0;
+        }
+        p {
+          font-size: 14px;
+          color: $military-green;
+        }
+        .button-wrapper {
+          display: flex;
+          gap: 10px;
+        }
+      }
+      img {
+        width: 50%;
+        @media (max-width: 1100px) {
+          width: 100%;
+        }
+      }
+    }
+  }
+
+  .pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0px;
+    max-width: 1440px;
+    width: 100%;
+    box-sizing: border-box;
+    border-top: solid 1px $light-grey;
+    margin-top: 20px;
+    @media (max-width: 1440px) {
+      margin: 20px 30px 0px 30px;
+    }
+    .arrow-button {
+      display: flex;
+      align-items: center;
+      background: transparent;
+      border: none;
+      gap: 8px;
+      cursor: pointer;
+      p {
+        color: $dark-green;
+        font-size: 14px;
+        font-weight: 500;
+      }
+    }
+    .pages {
+      button {
+        width: 40px;
+        height: 40px;
+        border-radius: 8px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        p {
+          margin: 0;
+          font-weight: 500;
+          font-size: 14px;
+          color: $dark-green;
+        }
+        &.active {
+          background: $grey-white;
+          color: $dark-blue;
+          p {
+            font-weight: 700;
+          }
+        }
+      }
+    }
+  }
+}

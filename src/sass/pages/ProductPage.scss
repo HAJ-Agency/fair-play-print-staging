@@ -1,0 +1,128 @@
+@use "../_variables" as *;
+
+.product-page {
+  .chooser-component-wrapper {
+    display: flex;
+    justify-content: end;
+  }
+  .heading-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 40px;
+    @media (max-width: 1100px) {
+      padding: 20px;
+    }
+    h1 {
+      color: $dark-green;
+      font-size: 40px;
+      font-weight: 500;
+      margin-bottom: 0;
+      @media (max-width: 768px) {
+        font-size: 28px;
+      }
+    }
+    p {
+      color: $military-green;
+      font-size: 16px;
+      font-weight: 400;
+      max-width: 572px;
+      text-align: center;
+    }
+  }
+  .filter-grid-wrapper {
+    display: flex;
+    max-width: 1440px;
+    align-items: flex-start;
+    width: 100%;
+    @media(max-width: 768px) {
+      flex-direction: column;
+      align-items: center;
+    }
+    .open-mobile-menu-btn-wrapper {
+      width: 100%;
+      @media (min-width: 768px) {
+        display: none;
+      }
+      .open-mobile-menu-btn {
+        margin-left: 20px;
+        background: none;
+        border: 1px solid $dark-green;
+        color: $dark-green;
+        padding: 8px 14px;
+        border-radius: 20px;
+        @media (min-width: 768px) {
+          display: none;
+        }
+        h3 {
+          margin: 0;
+        }
+      }
+    }
+  }
+  .loading-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+  }
+  .content {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+  }
+  .pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0px;
+    max-width: 1440px;
+    width: 100%;
+    box-sizing: border-box;
+    border-top: solid 1px $light-grey;
+    margin-top: 20px;
+    @media (max-width: 1440px) {
+      margin: 20px 30px 0px 30px;
+    }
+    .arrow-button {
+      display: flex;
+      align-items: center;
+      background: transparent;
+      border: none;
+      gap: 8px;
+      cursor: pointer;
+      p {
+        color: $dark-green;
+        font-size: 14px;
+        font-weight: 500;
+      }
+    }
+    .pages {
+      @media (max-width: 1100px) {
+        display: none;
+      }
+      button {
+        width: 40px;
+        height: 40px;
+        border-radius: 8px;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        p {
+          margin: 0;
+          font-weight: 500;
+          font-size: 14px;
+          color: $dark-green;
+        }
+        &.active {
+          background: $grey-white;
+          color: $dark-blue;
+          p {
+            font-weight: 700;
+          }
+        }
+      }
+    }
+  }
+}

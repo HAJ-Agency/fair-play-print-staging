@@ -1,0 +1,74 @@
+@use "../_variables" as *;
+
+.about-us-page {
+  .heading-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    h1 {
+      text-align: center;
+      color: $dark-green;
+      font-size: 50px;
+      font-weight: 500;
+      width: 664px;
+      @media (max-width: 1100px) {
+        padding: 20px;
+        font-size: 44px;
+        line-height: 1;
+        margin-bottom: 0;
+        margin-top: 0;
+      }
+    }
+  }
+  .hero-wrapper {
+    padding: 0px 64px 30px 64px;
+    width: 1440px;
+    @media (max-width: 1100px) {
+      padding: 20px;
+    }
+    .hero-block {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      height: 60vh;
+      border-radius: 20px;
+      padding: 56px;
+      box-sizing: border-box;
+      @media (max-width: 1100px) {
+        background-position: 39% 100%;
+        padding: 20px;
+      }
+    }
+  }
+  .text-wrapper {
+    display: flex;
+    padding: 34px 64px 64px 64px;
+    gap: 80px;
+    max-width: 1440px;
+    @media (max-width: 1100px) {
+      padding: 20px;
+      flex-direction: column;
+      gap: 0;
+    }
+    h2 {
+      width: 50%;
+      font-size: 42px;
+      font-weight: 500;
+      color: $dark-green;
+      margin-top: 0;
+      @media (max-width: 1100px) {
+        width: 100%;
+      }
+    }
+    .about-us-text-block {
+      width: 50%;
+      color: $military-green;
+      margin-top: 0;
+      @media (max-width: 1100px) {
+       width: 100%;
+      }
+    }
+  }
+}

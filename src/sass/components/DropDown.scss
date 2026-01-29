@@ -1,0 +1,65 @@
+@use "../_variables" as *;
+
+.dropdown-backdrop {
+  width: 100vw;
+  height: 100vh;
+  z-index: 5;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.relative-wrapper {
+  position: relative;
+  z-index: 5;
+  max-width: 300px;
+  padding-bottom: 40px;
+  .dropdown-wrapper {
+    display: flex;
+    padding: 13px 10px;
+    border: 1px solid $dark-green;
+    background: $white;
+    justify-content: space-between;
+    cursor: pointer;
+    p {
+      margin: 0;
+      color: $dark-green;
+    }
+    .price-img-wrapper {
+      display: flex;
+      gap: 15px;
+      img {
+        width: 12px;
+      }
+    }
+  }
+  
+  .dropdown-items {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid $dark-green;
+    margin-top: 10px;
+    position: absolute;
+    background: $white;
+    box-sizing: border-box;
+    width: 100%;
+    .item {
+      display: flex;
+      justify-content: space-between;
+      padding: 13px 10px;
+      cursor: pointer;
+      p {
+        color: $dark-green;
+        margin: 0;
+      }
+      .price-wrapper {
+        display: flex;
+        gap: 2px;
+      }
+      &:hover {
+        background: $grey;
+      }
+    }
+  }
+}
+

@@ -1,0 +1,146 @@
+@use "../_variables" as *;
+
+.single-swiper-wrapper {
+  display: flex;
+  align-items: center;
+  width: 50%;
+  padding-left: 64px;
+  @media (max-width: 1100px) {
+    width: 100%;
+    padding: 0px;
+    box-sizing: border-box;
+  }
+  button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    @media (max-width: 1100px) {
+      display: none;
+    }
+  }
+  .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+      .product-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #f8f8f847;
+        padding: 30px;
+        height: 70vh;
+        text-decoration: none;
+        color: $dark-green;
+        max-width: 636px;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: left;
+        @media (max-width: 1100px) {
+          object-fit: contain;
+          padding: 0;
+        }
+        img {
+          max-width: 410px;
+          cursor: pointer;
+          width: 100%;
+          max-height: 100%;
+          object-fit: contain;
+          box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+          @media (max-width: 1100px) {
+            width: 100%;
+            max-width: 250px;
+          }
+        }
+      }
+    }
+  }
+  .full-screen-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    z-index: 7;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, .8);
+    box-sizing: border-box;
+    @media (max-width: 800px) {
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      background: $white;
+      border-radius: 50%;
+      padding: 20px;
+      z-index: 10;
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+      &:first-child {
+        margin-right: 10px;
+      }
+      &:last-child {
+        margin-left: 10px;
+      }
+      &.not-active {
+        background: $grey-text;
+        cursor: not-allowed;
+      }
+      img {
+        width: 16px;
+        height: auto;
+      }
+    }
+    .img-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      img {
+        max-width: 800px;
+        max-height: 80vh;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        @media (max-width: 1000px) {
+          width: 76%;
+        }
+      }
+      &:hover {
+        button {
+          animation-name: showCloseBtn;
+          animation-duration: 0.6s;
+          opacity: 1;
+        }
+      }
+      button {
+        opacity: 0;
+        background: $white;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        padding: 10px;
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+        p {
+          margin: 0;
+          line-height: 1;
+        }
+        @media (max-width: 600px) {
+          top: 0;
+          right: 0;
+        }
+      }
+    }
+  }
+
+  @keyframes showCloseBtn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }

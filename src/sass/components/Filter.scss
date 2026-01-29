@@ -1,0 +1,14 @@
+@use "../_variables" as *;
+
+.filter-wrapper {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0px 40px;
+  max-width: 1440px;
+  width: 100%;
+  @media(max-width: 768px) {
+    display: none;
+    // justify-content: space-between;
+    // padding: 0px 21px;
+  }
+}

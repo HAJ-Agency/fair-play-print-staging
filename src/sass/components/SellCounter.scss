@@ -1,0 +1,15 @@
+@use "../_variables" as *;
+
+.sell-counter {
+  padding-top: 20px;
+  input {
+    border: 1px solid $grey-border;
+    border-radius: 8px;
+    padding: 10px 14px;
+    width: 445px;
+    @media (max-width: 1100px) {
+      max-width: 300px;
+      width: 100%;
+    }
+  }
+}

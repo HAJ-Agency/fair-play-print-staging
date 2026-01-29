@@ -1,0 +1,26 @@
+@use "../_variables" as *;
+
+.product-search-bar {
+  display: flex;
+  align-items: center;
+  border: 1px solid $dark-green;
+  padding: 8px 12px;
+  gap: 4px;
+  @media (max-width: 768px) {
+    display: none;
+  }
+  input {
+    border: none;
+    height: 20px;
+    color: $dark-green;
+    @media (max-width: 768px) {
+      width: 134px;
+    }
+    &:focus-visible {
+      outline: none;
+    }
+    &::placeholder {
+      color: $military-green;
+    }
+  }
+}

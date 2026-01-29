@@ -1,0 +1,111 @@
+@use "../_variables" as *;
+
+.association-page {
+  padding: 64px;
+  @media (max-width: 1100px) {
+    padding: 20px;
+  }
+  .profile-block-wrapper {
+    max-width: 1440px;
+    width: 100%;
+    padding-bottom: 64px;
+    @media (max-width: 1100px) {
+      padding: 0px;
+    }
+    .green-block {
+      position: relative;
+      .upload-image-wrapper {
+          cursor: pointer;
+          color: white;
+          width: 200px;
+          padding: 20px;
+          opacity: 0;
+          transition: opacity .3s;
+          p {
+            margin-top: 0;
+          }
+        }
+      &:hover {
+        .upload-image-wrapper {
+          opacity: 1;
+        }
+        .style-settings-button-wrapper {
+          opacity: 1;
+        }
+      }
+      height: 240px;
+      background-image: url('../img/register-shape.svg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-color: $dark-green;
+      border-radius: 20px 20px 0px 0px;
+      @media (max-width: 1100px) {
+        border-radius: 0px;
+      }
+    }
+    .profile-block {
+      display: flex;
+      justify-content: space-between;
+      padding: 0px 32px;
+      @media (max-width: 1100px) {
+        flex-direction: column;
+        padding: 20px;
+      }
+      .info-and-img {
+        display: flex;
+        align-items: center;
+        position: relative;
+        .profile-pic {
+          width: 158px;
+          height: 158px;
+          border-radius: 50%;
+          position: absolute;
+          object-fit: cover;
+          top: -47px;
+          border: 3px solid $white;
+          background: rgba(0, 0, 0, .4);
+          @media (max-width: 1100px) {
+            top: -70px;
+          }
+        }
+        .profile-info {
+          margin-left: 200px;
+          @media (max-width: 1100px) {
+            margin-left: 167px;
+          }
+          .spacer {
+            padding: 10px 0px;
+          }
+          h3 {
+            font-size: 28px;
+            font-weight: 500;
+            color: $dark-green;
+            margin: 0;
+          }
+          .admin {
+            font-size: 12px;
+            font-weight: 500;
+            color: $military-green;
+            margin: 5px 0px;
+          }
+          p {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 400;
+            color: $dark-green;
+            @media (max-width: 1100px) {
+              font-size: 12px;
+            }
+          }
+        }
+      }
+    }
+  }
+  .button-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    max-width: 1440px;
+    padding-top: 40px;
+  }
+}

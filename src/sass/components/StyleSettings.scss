@@ -1,0 +1,40 @@
+@use "../_variables" as *;
+
+.style-settings-button-wrapper {
+  position: absolute; 
+  right: 10px;
+  top: 10px;
+  opacity: 0;
+  transition: opacity .3s;
+  button {
+    width: fit-content;
+    background: $white;
+    padding: 6px;
+    border-radius: 12px;
+    cursor: pointer;
+    img {
+      width: 24px;
+    }
+  }
+}
+.style-settings-modal {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  background: $white;
+  padding: 20px;
+  border-radius: 12px;
+  h3 {
+    color: $dark-green;
+  }
+  .close-btn-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    button {
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+  }
+}
+

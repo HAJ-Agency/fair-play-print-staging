@@ -1,0 +1,57 @@
+@use "../_variables" as *;
+
+.sorting-button-wrapper {
+  position: relative;
+  .is-reversed {
+    flex-direction: row-reverse;
+    border-radius: 8px !important;
+    padding: 10px 14px !important;
+  }
+  .dropdown {
+    display: flex;
+    flex-direction: column;
+    width: 207px;
+    position: absolute;
+    top: 47px;
+    left: -92px;
+    z-index: 5;
+    .dropdown-item {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      background: $white;
+      border: 1px solid $grey-border;
+      justify-content: space-between;
+      cursor: pointer;
+      &:hover {
+        background: $grey;
+      }
+      &:first-child {
+        border-radius: 10px 10px 0px 0px;
+        border-bottom: none;
+      }
+      &:last-child {
+        border-radius: 0px 0px 10px 10px;
+        border-top: none;
+      }
+      .img-p {
+        display: flex;
+        gap: 10px;
+        p {
+          color: $military-green;
+          font-weight: 500;
+          font-size: 14px;
+          margin: 0;
+        }
+      }
+    }
+  }
+}
+.sorting-backdrop {
+  width: 100vw;
+  height: 100vh;
+  z-index: 4;
+  position: fixed;
+  top: 0;
+  left: 0;
+}

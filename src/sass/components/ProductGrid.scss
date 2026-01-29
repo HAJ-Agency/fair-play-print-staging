@@ -1,0 +1,154 @@
+@use "../_variables" as *;
+
+.product-grid-area {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+  padding: 64px;
+  gap: 44px;
+  max-width: 1440px;
+  width: 100%;
+  @media (max-width: 1300px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @media (max-width: 768px) {
+    padding: 20px;
+    gap: 20px;
+  }
+  .product {
+    width: 300px;
+    height: 380px;
+    color: $dark-green;
+    text-decoration: none;
+    padding-bottom: 40px;
+    @media (max-width: 768px) {
+      width: 100%;
+      max-width: 150px;
+      max-height: 200px;
+      height: 100%;
+      padding-bottom: 20px;
+    }
+    .image-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: $grey;
+      padding: 24px 60px;
+      position: relative;
+      height: 300px;
+      @media (max-width: 768px) {
+        max-height: 140px;
+        min-height: 100px;
+        padding: 6px;
+      }
+      img {
+        width: 205px;
+        max-height: 300px;
+        @media (max-width: 768px) {
+          width: 100px;
+        }
+      }
+    .overlay {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      position: absolute;
+      z-index: 4;
+      transition: 0.3s;
+      a {
+        display: none;
+        transition: 0.3s;
+      }
+      &:hover {
+        background: rgba(0, 0, 0, .4);
+        a {
+          display: block;
+        }
+      }
+    }
+    .overlay-last {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      position: absolute;
+      z-index: 4;
+      transition: 0.3s;
+      a {
+        display: none;
+        transition: 0.3s;
+      }
+      &:hover {
+        background: rgba(0, 0, 0, .8);
+        a {
+          display: block;
+        }
+      }
+    }
+    }
+    .name-price {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      padding-top: 14px;
+      p {
+        margin: 0;
+        font-size: 18px;
+        @media(max-width: 768px) {
+          font-size: 12px;
+        }
+      }
+      .title {
+        max-width: 220px;
+        margin-bottom: 5px;
+      }
+      .price {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        .small-text {
+          font-size: 8px;
+        }
+        p {
+          margin: 0;
+          text-align: end;
+        }
+      }
+    }
+    .product-info-wrapper {
+      display: flex;
+      align-items: flex-start;
+      width: 100%;
+      @media(max-width: 768px) {
+        display: none;
+      }
+      .product-info {
+        color: $military-green;
+        font-size: 15px;
+        font-weight: 400;
+        text-decoration: underline;
+        margin: 0;
+        &:-webkit-scrollbar {
+          display: none;
+        }
+      }
+    }
+  }
+}
+.no-products {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70%;
+  p {
+    color: $dark-green;
+  }
+  @media (max-width: 768px) {
+    margin-top: 60px;
+  }
+}

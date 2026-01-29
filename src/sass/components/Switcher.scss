@@ -1,0 +1,128 @@
+@use "../_variables" as *;
+
+.switcher-wrapper {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 30px;
+  gap: 10px;
+  @media (max-width: 768px) {
+    display: none;
+  }
+  .create {
+    display: flex;
+    align-items: flex-start;
+    background: transparent;
+    border: none;
+    gap: 10px;
+    padding: 0px 10px 0px 10px;
+    border-bottom: 3px solid transparent;
+    text-decoration: none;
+    @media (max-width: 768px) {
+      padding: 0px 5px 0px 5px;
+    }
+    cursor: pointer;
+    .text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      h3 {
+        margin-top: 0;
+        margin-bottom: 0;
+        font-size: 16px;
+        font-weight: 500;
+        color: $grey-text;
+        @media (max-width: 768px) {
+          font-size: 10px;
+        }
+      }
+      p {
+        margin-top: 0;
+        font-size: 12px;
+        font-weight: 400;
+        color: $grey-text;
+        @media (max-width: 1100px) {
+          font-size: 10px;
+        }
+      }
+    }
+    &:hover {
+      border-bottom: 3px solid $light-green;
+      svg {
+        path {
+          fill: $light-green !important;
+        }
+      }
+      h3 {
+        color: $dark-green;
+      }
+      p {
+        color: $military-green;
+      }
+    }
+    &.active {
+      border-bottom: 3px solid $light-green;
+      h3 {
+        color: $dark-green;
+      }
+      p {
+        color: $military-green;
+      }
+    }
+  }
+  .done {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: transparent;
+    border: none;
+    padding: 0px 10px 0px 10px;
+    border-bottom: 3px solid transparent;
+    text-decoration: none;
+    @media (max-width: 768px) {
+      padding: 0px 5px 0px 5px;
+    }
+    cursor: pointer;
+    .text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      h3 {
+        margin-top: 0;
+        margin-bottom: 0;
+        font-size: 16px;
+        font-weight: 500;
+        color: $grey-text;
+        @media (max-width: 768px) {
+          font-size: 10px;
+        }
+      }
+      p {
+        margin-top: 0;
+        font-size: 12px;
+        font-weight: 400;
+        color: $grey-text;
+        @media (max-width: 1100px) {
+          font-size: 10px;
+        }
+      }
+    }
+    &:hover {
+      border-bottom: 3px solid $light-green;
+      h3 {
+        color: $dark-green;
+      }
+      p {
+        color: $military-green;
+      }
+    }
+    &.active {
+      border-bottom: 3px solid $light-green;
+      h3 {
+        color: $dark-green;
+      }
+      p {
+        color: $military-green;
+      }
+    }
+  }
+}

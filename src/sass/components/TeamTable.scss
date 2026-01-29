@@ -1,0 +1,162 @@
+@use "../_variables" as *;
+
+.table-wrapper {
+  max-width: 1440px;
+  width: 100%;
+  padding: 32px 64px;
+  @media (max-width: 1100px) {
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  .title-wrapper{
+    border: 1px solid $light-grey;
+    padding: 24px;
+    border-radius: 12px 12px 0px 0px;
+    h3 {
+      color: $dark-green;
+      font-size: 28px;
+      font-weight: 500;
+      margin-top: 0;
+    }
+    p {
+      color: $dark-green;
+      font-size: 16px;
+      font-weight: 400;
+      margin-bottom: 0;
+    }
+  }
+  .responsive-wrapper {
+    overflow-x: auto;
+    table {
+      width: 100%;
+      border-spacing: 0;
+      border-bottom: 1px solid $light-grey;
+      border-right: 1px solid $light-grey;
+      border-left: 1px solid $light-grey;
+      .table-heads {
+        th {
+          text-align: start;
+          color: $dark-green;
+          font-size: 20px;
+          font-weight: 600;
+          padding: 10px;
+          white-space: nowrap;
+        }
+      }
+      .table-data {
+        td {
+          padding: 10px;
+          .team-name-link {
+            display: flex;
+            align-items: center;
+            color: $dark-green;
+            gap: 5px;
+            text-decoration: none;
+            border-bottom: 1px solid $dark-green;
+            width: fit-content;
+            white-space: nowrap;
+          }
+          .team-name-text {
+            display: flex;
+            align-items: center;
+            color: $dark-green;
+            gap: 5px;
+            width: fit-content;
+            white-space: nowrap;
+            @media (max-width: 1250px) {
+              overflow: hidden;
+              text-overflow: ellipsis;
+              width: 150px;
+            }
+          }
+          .mail-link-button {
+            display: flex;
+            color: $dark-green;
+            border-color: $dark-green;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            padding: 10px 20px;
+            font-size: 13px;
+            border-radius: 200px;
+            font-weight: 500;
+            max-width: fit-content;
+            gap: 9px;
+            &.has-border {
+              border: 2px solid;
+            }
+            img {
+              width: 18px;
+            }
+            @media (max-width: 1100px) {
+              font-size: 9px;
+              padding: 5px 19px;
+            }
+        }
+        .link-wrapper {
+          display: flex;
+          align-items: center;
+          gap: 9px;
+          background: transparent;
+          border: none;
+          cursor: pointer;
+        }
+        .statistic-button {
+          background: none;
+          border: none;
+          margin-left: 34px;
+          cursor: pointer;
+          .stats-modal-relative {
+            position: relative;
+          }
+        }
+        }
+        &:nth-child(odd) {
+          background: $grey-white;
+        }
+        .delete-button {
+          display: flex;
+          justify-content: flex-end;
+        }
+      }
+      .total-sales {
+        display: flex;
+        flex-direction: column;
+        text-align: start;
+        padding: 10px;
+        p {
+          margin-bottom: 0;
+          color: $military-green;
+          font-size: 14px;
+          font-weight: 600;
+        }
+        h3 {
+          margin-top: 0;
+          color: $dark-green;
+          font-size: 24px;
+          font-weight: 500;
+        }
+      }
+      .statistic-association {
+        text-align: start;
+        justify-content: center;
+        .statistic-button {
+          background: none;
+          border: none;
+          margin-left: 45px;
+          cursor: pointer;
+          .stats-modal-relative {
+            position: relative;
+          }
+        }
+        p {
+          margin-top: 0;
+          color: $military-green;
+          font-size: 14px;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+  
+}

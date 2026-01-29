@@ -1,0 +1,39 @@
+@use "../_variables" as *;
+
+.announcement-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 10px;
+  background: $dark-green;
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+  .announce-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: $white;
+    @media (max-width: 768px) {
+      &:first-child {
+        margin-bottom: 10px;
+      }
+    }
+    p {
+      margin: 0;
+      font-size: 12px;
+    }
+    a {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: $white;
+      min-width: 80px;
+      transition: transform 0.5s, gap 0.5s;
+      &:hover {
+        gap: 12px;
+      }
+    }
+  }
+}

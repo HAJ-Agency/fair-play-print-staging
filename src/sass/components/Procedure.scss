@@ -1,0 +1,55 @@
+@use "../_variables" as *;
+
+.procedure-top-wrapper {
+  width: 50%;
+  @media (max-width: 1100px) {
+    width: 100%;
+  }
+  .procedure-wrapper {
+    display: flex;
+    gap: 40px;
+    @media (max-width: 1100px) {
+      gap: 20px;
+    }
+    .index-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      .index {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        border: 3px solid $orange;
+        border-radius: 50%;
+        margin-bottom: 16px;
+        h3 {
+          font-size: 22px;
+          color: $dark-green;
+          margin: 0;
+        }
+      }
+      .pin {
+        width: 2px;
+        height: 100px;
+        background: $dark-green;
+        margin-bottom: 16px;
+      }
+    }
+    .info-wrapper {
+      max-width: 526px;
+      width: 100%;
+      h3 {
+        color: $dark-green;
+        font-size: 24px;
+        font-weight: 500;
+        margin-top: 0;
+      }
+      p {
+        color: $military-green;
+      }
+    }
+  }
+}
+

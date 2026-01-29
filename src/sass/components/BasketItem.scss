@@ -1,0 +1,124 @@
+@use "../_variables" as *;
+
+.basket-item-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  .basket-item {
+    display: flex;
+    gap: 20px;
+    img {
+      max-height: 160px;
+      max-width: 100px;
+    }
+    .item-wrapper {
+      width: 100%;
+      .item {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        h4 {
+          margin-top: 0;
+          margin-bottom: 0;
+          color: $dark-green;
+          font-size: 16px;
+          font-weight: 500;
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          max-width: 140px;
+        }
+        .trash-btn {
+          cursor: pointer;
+          background: transparent;
+          border: none;
+          img {
+            width: 18px;
+            height: auto;
+          }
+        }
+      }
+      p {
+        color: $military-green;
+        font-size: 10px;
+        font-weight: 500;
+        margin-top: 0;
+      }
+      h4 {
+        color: $dark-green;
+        font-size: 16px;
+        font-weight: 500;
+      }
+      .small-buttons-wrapper {
+        display: flex;
+        gap: 5px;
+        .small-button {
+          padding: 6px 10px;
+          margin-bottom: 10px;
+          font-size: 10px;
+          font-weight: 500;
+          border: 1px solid $dark-green;
+          background: transparent;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 200px;
+          max-width: fit-content;
+          gap: 9px;
+          cursor: pointer;
+          @media (max-width: 600px) {
+            padding: 6px;
+            font-size: 8px;
+          }
+          p {
+            margin: 0;
+            font-size: 10px;
+            font-weight: 500;
+            color: $dark-green;
+            font-family: 'Switzer', sans-serif;
+            @media (max-width: 600px) {
+              font-size: 8px;
+            }
+          }
+          &.active {
+            background: $dark-green;
+            p {
+              color: $white;
+            }
+          }
+        }
+        .frame-button-picker-wrapper {
+          position: relative;
+          .frame-picker-wrapper {
+            position: absolute;
+            width: 100%;
+            border: 1px solid $dark-green;
+            border-radius: 10px;
+            box-sizing: border-box;
+            a {
+              text-decoration: none;
+              &:first-child {
+                p {
+                  border-radius: 10px 10px 0px 0px;
+                }
+              }
+              &:last-child {
+                p {
+                  border-radius: 0px 0px 10px 10px;
+                }
+              }
+              p {
+                padding: 5px 10px;
+                margin: 0;
+                &:hover {
+                  background: $dark-green;
+                  color: $white;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

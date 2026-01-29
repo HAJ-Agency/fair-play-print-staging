@@ -1,0 +1,52 @@
+@use "../_variables" as *;
+
+.sustainability-page {
+  .info-image-wrapper {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 80px;
+    padding: 112px 64px;
+    max-width: 1440px;
+    width: 100%;
+    @media (max-width: 1100px) {
+      flex-direction: column-reverse;
+      padding: 20px;
+      gap: 20px;
+    }
+    .information-block {
+      h1 {
+        color: $dark-green;
+        font-size: 36px;
+        font-weight: 500;
+        margin-top: 0;
+      }
+      h2 {
+        max-width: 540px;
+        width: 100%;
+        color: $military-green;
+        font-size: 18px;
+        font-weight: 400;
+      }
+      h3 {
+        color: $dark-green;
+        font-size: 24px;
+        font-weight: 500;
+      }
+      p {
+        max-width: 540px;
+        width: 100%;
+        color: $military-green;
+        font-weight: 400;
+        font-size: 14px;
+        a {
+          color: $dark-green;
+        }
+      }
+    }
+    img {
+      width: 100%;
+      max-width: 600px;
+    }
+  }
+}

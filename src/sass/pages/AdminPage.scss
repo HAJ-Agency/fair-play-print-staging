@@ -1,0 +1,217 @@
+@use "../_variables" as *;
+
+.admin-page {
+  padding: 64px;
+  @media (max-width: 1100px) {
+    padding: 0px;
+  }
+  .profile-block-wrapper {
+    padding: 64px 0px;
+    max-width: 1440px;
+    width: 100%;
+    @media (max-width: 1100px) {
+      padding: 0px;
+    }
+    .green-block {
+        .upload-image-wrapper {
+          cursor: pointer;
+          color: white;
+          width: 200px;
+          padding: 20px;
+          opacity: 0;
+          p {
+            margin-top: 0;
+          }
+        }
+      &:hover {
+        .upload-image-wrapper {
+          opacity: 1;
+        }
+      }
+      height: 240px;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-color: $dark-green;
+      background-position: top;
+      border-radius: 20px 20px 0px 0px;
+      @media (max-width: 1100px) {
+        border-radius: 0px;
+      }
+    }
+    .profile-block {
+      display: flex;
+      justify-content: space-between;
+      padding: 0px 32px;
+      @media (max-width: 1100px) {
+        flex-direction: column;
+        padding: 20px;
+      }
+      .info-and-img {
+        display: flex;
+        align-items: center;
+        position: relative;
+        .profile-pic {
+          width: 158px;
+          height: 158px;
+          border-radius: 50%;
+          position: absolute;
+          top: -47px;
+          border: 3px solid $white;
+          background: rgba(0, 0, 0, .4);
+          object-fit: cover;
+          @media (max-width: 1100px) {
+            top: -70px;
+          }
+        }
+        .loader-wrapper {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 158px;
+          height: 158px;
+          border-radius: 50%;
+          position: absolute;
+          top: -47px;
+          border: 3px solid $white;
+          background: $white;
+          @media (max-width: 1100px) {
+            top: -70px;
+          }
+        }
+        .profile-info {
+          margin-left: 200px;
+          @media (max-width: 1100px) {
+            margin-left: 167px;
+          }
+          h3 {
+            font-size: 28px;
+            font-weight: 500;
+            color: $dark-green;
+            margin: 0;
+            @media (max-width: 1100px) {
+              font-size: 16px;
+            }
+          }
+          .admin {
+            font-size: 12px;
+            font-weight: 500;
+            color: $military-green;
+            margin: 5px 0px;
+          }
+          p {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 400;
+            color: $dark-green;
+            @media (max-width: 1100px) {
+              font-size: 12px;
+            }
+          }
+        }
+      }
+      .copy-and-email {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        @media (max-width: 1100px) {
+          margin-top: 40px;
+        }
+        p {
+          font-size: 14px;
+          font-weight: 500;
+          color: $dark-green;
+        }
+        .button-wrapper {
+          display: flex;
+          gap: 10px;
+          .mail-link-button {
+            display: flex;
+            color: $dark-green;
+            border-color: $dark-green;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            padding: 14px 24px;
+            font-size: 13px;
+            border-radius: 200px;
+            font-weight: 500;
+            max-width: fit-content;
+            gap: 9px;
+            &.has-border {
+              border: 2px solid;
+            }
+          }
+        }
+      }
+    }
+  }
+  .qr-sell-goals-block {
+    display: flex;
+    width: 100%;
+    max-width: 1440px;
+    gap: 40px;
+    @media (max-width: 1100px) {
+      flex-direction: column;
+    }
+    .holiday-ad {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 30px;
+      border: 1px solid $orange;
+      border-radius: 20px;
+      @media (max-width: 1100px) {
+        flex-direction: column-reverse;
+        box-sizing: border-box;
+        border: none;
+        padding: 20px;
+      }
+      .info {
+        width: 50%;
+        @media (max-width: 1100px) {
+          width: 100%;
+        }
+        h3 {
+          font-size: 24px;
+          font-weight: 500;
+          color: $dark-green;
+          margin-top: 0;
+        }
+        p {
+          font-size: 14px;
+          color: $military-green;
+        }
+        .button-wrapper {
+          display: flex;
+          gap: 10px;
+          margin-top: 30px;
+        }
+      }
+      img {
+        width: 50%;
+        @media (max-width: 1100px) {
+          width: 100%;
+        }
+      }
+    }
+  }
+  .information-block {
+    max-width: 1440px;
+    width: 100%;
+    @media (max-width: 1100px) {
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    h3 {
+      font-size: 24px;
+      font-weight: 500;
+      color: $dark-green;
+    }
+    p {
+      font-size: 16px;
+      font-weight: 400;
+      color: $military-green;
+    }
+  }
+}

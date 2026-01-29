@@ -1,0 +1,54 @@
+// COLORS
+
+$dark-green: #274F3E;
+$light-green: #00B266;
+$military-green: #60766D;
+$grey-white: #F1F5F3;
+$yellow: #EBFF04;
+$orange: #FF6108;
+$white: #FFFFFF;
+$grey: #F8F8F8;
+$grey-text: #9f9f9f;
+$grey-border: #D0D5DD;
+$dark-grey: #475467;
+$light-grey: #EAECF0;
+$dark-blue: #1D2939;
+
+
+/*******************************************
+--- WIDTHS ---
+********************************************/
+$large-section-width: 1216px;
+$medium-section-width: 1040px;
+$small-section-width: 960px;
+$xsmall-section-width: 480px;
+$supersmall-section-width: 384px;
+
+/*******************************************
+--- GAPS ---
+********************************************/
+$xsmall-gap: 6px;
+$small-gap: 9px;
+$medium-gap: 16px;
+$default-gap: 32px;
+$large-gap: 48px;
+$xlarge-gap: 64px;
+
+/*******************************************
+--- BREAKPOINTS ---
+********************************************/
+$desktop-break: 1240px;
+$pad-break: 960px;
+$mobile-break: 480px;
+
+/*******************************************
+--- MENU ---
+********************************************/
+$desktop-menu-height: 117px;
+$mobile-menu-height: 90px;
+$admin-desktop-menu-height: 107px;
+:root {
+   --desktop-menu-height: 117px;
+   --mobile-menu-height: 90px;
+   --admin-desktop-menu-height: 107px;
+}

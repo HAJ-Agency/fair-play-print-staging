@@ -1,0 +1,213 @@
+@use "../_variables" as *;
+
+.settings-wrapper {
+  padding: 32px 64px;
+  max-width: 1440px;
+  width: 100%;
+  box-sizing: border-box;
+  @media (max-width: 1100px) {
+    padding: 20px;
+  }
+  h3 {
+    font-weight: 600;
+    font-size: 18px;
+    color: $dark-green;
+    margin-bottom: 0;
+  }
+  h4 {
+    font-weight: 600;
+    font-size: 14px;
+    color: $dark-green;
+    margin-bottom: 0;
+    margin-top: 7px;
+  }
+  p {
+    font-weight: 400;
+    font-size: 14px;
+    color: $military-green;
+    margin-top: 7px;
+  }
+  .account-settings {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   border-bottom: 1px solid $dark-green;
+   padding-bottom: 10px; 
+    @media (max-width: 1100px) {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+  .login-settings {
+    display: flex;
+    gap: 50px;
+    width: 100%;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    .form {
+      width: 30%;
+      @media (max-width: 1100px) {
+        width: 100%;
+      }
+      input {
+        border: 1px solid $grey-border;
+        border-radius: 8px;
+        padding: 10px 14px;
+        width: 445px;
+      }
+    }
+    .button-wrapper {
+      display: flex;
+      align-items: flex-end;
+      width: 30%;
+      .padding-setting {
+        padding: 10px 24px;
+      }
+    }
+  }
+  .contact-settings {
+    display: flex;
+    gap: 75px;
+    width: 100%;
+    margin-top: 20px;
+    @media (max-width: 1100px) {
+      flex-direction: column;
+      gap: 20px;
+    }
+    .form {
+      display: flex;
+      flex-direction: column;
+      width: 30%;
+      gap: 16px;
+      @media (max-width: 1100px) {
+        width: 100%;
+        max-width: 300px;
+      }
+      input {
+        border: 1px solid $grey-border;
+        border-radius: 8px;
+        padding: 10px 14px;
+        width: 445px;
+      }
+    }
+    .button-wrapper {
+      display: flex;
+      align-items: flex-end;
+      width: 30%;
+      .padding-setting {
+        padding: 10px 24px;
+      }
+    }
+  }
+  .club-name {
+    display: flex;
+    padding-top: 20px;
+    @media (max-width: 1100px) {
+      flex-direction: column;
+      gap: 20px;
+    }
+    .text-wrapper {
+      width: 296px;
+      h4 {
+        margin-top: 0;
+      }
+    }
+    input {
+      border: 1px solid $grey-border;
+      border-radius: 8px;
+      padding: 10px 14px;
+      width: 445px;
+      @media (max-width: 1100px) {
+        max-width: 300px;
+        width: 100%;
+      }
+    }
+  }
+  .image-upload-wrapper {
+    display: flex;
+    padding: 33px 0px;
+    align-items: flex-start;
+    @media (max-width: 1100px) {
+      flex-direction: column;
+    }
+    .text-wrapper {
+      width: 296px;
+      h4 {
+        margin-top: 0;
+      }
+    }
+    .image-uploader {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      @media (max-width: 1100px) {
+        flex-direction: column;
+      }
+      .profile-pic {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .drop-area {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 16px 24px;
+        border: 2px solid $light-green;
+        border-radius: 12px;
+        max-width: 361px;
+        cursor: pointer;
+        .click-area {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          .click-area-text {
+            display: flex;
+            align-items: flex-start;
+            gap: 7px;
+            padding-top: 12px; 
+            .diff-text-wrapper {
+              display: flex;
+              gap: 5px;
+              .green {
+                color: $light-green;
+              }
+              .grey {
+                color: $military-green;
+              }
+            }
+            p {
+              margin: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+  .description-settings {
+    display: flex;
+    gap: 12px;
+    padding-top: 30px;
+    @media (max-width: 1100px) {
+      flex-direction: column;
+    }
+    .text-wrapper {
+      width: 280px;
+      h4 {
+        margin-top: 0;
+      }
+    }
+    textarea {
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid $grey-border;
+      width: 100%;
+      width: 445px;
+      @media (max-width: 1100px) {
+        max-width: 300px;
+        width: 100%;
+      }
+    }   
+  }
+}

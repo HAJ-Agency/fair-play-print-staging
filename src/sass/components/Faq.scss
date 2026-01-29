@@ -1,0 +1,44 @@
+@use "../_variables" as *;
+
+.faq-wrapper {
+  width: 50%;
+  margin-bottom: 10px;
+  &.full-w {
+    width: 100%;
+  }
+  @media(max-width: 1100px) {
+    width: 100%;
+  }
+  .faq {
+    border-bottom: 1px solid $dark-green;
+    cursor: pointer;
+    &.has-top-border {
+      border-top: 1px solid $dark-green;
+    }
+    .html-desc {
+      display: block;
+      color: $military-green;
+    }
+    div {
+      display: flex;
+      justify-content: space-between;
+      h3 {
+        font-size: 20px;
+        color: $dark-green;
+        font-weight: 500;
+      }
+    }
+    .faq-html {
+      display: block;
+      a {
+        color: $dark-green;
+      }
+    }
+    p {
+      color: $military-green;
+      font-size: 16px;
+      font-weight: 400;
+      margin-top: 0;
+    }
+  }
+}

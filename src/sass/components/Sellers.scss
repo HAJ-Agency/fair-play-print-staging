@@ -1,0 +1,9 @@
+@use "../_variables" as *;
+
+.button-wrapper-seller {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  max-width: 1440px;
+  padding: 40px 64px; 
+}
