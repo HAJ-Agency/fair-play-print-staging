@@ -1,6 +1,6 @@
 # Fair Play Print Dokumentation
 
-## Developing
+## Developing ching
 /app -> pnpm run dev
 / -> pnpm run dev
 
